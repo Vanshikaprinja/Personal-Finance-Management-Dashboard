@@ -24,6 +24,9 @@ The dataset used for this project is provided in the file **Finance Database.xls
 
 📌 You can find it here: [Finance Database.xlsx](./Finance%20Database.xlsx)  
 
+## 📷 Dashboard Preview
+![Dashboard Screenshot](./images/dashboard.png)
+
 
 
 ## 🚀 Dashboard Insights
