@@ -14,6 +14,16 @@ The goal is to provide clear financial insights, identify spending patterns, and
 - Insights into spending patterns to improve **budgeting and financial planning**.  
 - Dynamic and interactive reports with filters for deeper analysis.  
 
+## 📂 Dataset
+
+The dataset used for this project is provided in the file **Finance Database.xlsx** included in this repository.  
+
+- The file contains sample records of **Income, Expenses, Savings, and Investments**.  
+- Expense data is further broken down into **sub-categories** such as EMI, Rent, Shopping, and Mutual Funds.  
+- The data is structured in a way that allows smooth integration with **Power BI** for visualization.  
+
+📌 You can find it here: [Finance Database.xlsx](./Finance%20Database.xlsx)  
+
 
 
 ## 🚀 Dashboard Insights
